@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breathe With Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-ocean phase-inhale">
+    <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+    <div class="app" role="main">
+        <header>
+            <h1>breathe with me</h1>
+        </header>
+
+        <section class="control-panel">
+            <div class="control-group">
+                <label for="mode-select">Breathing Mode</label>
+                <select id="mode-select">
+                    <option value="478">4-7-8 Breathing</option>
+                    <option value="box">Box Breathing (4-4-4-4)</option>
+                    <option value="calm">Big Deep Breaths</option>
+                </select>
+                <p id="mode-description">Classic 4-7-8 rhythm for deep relaxation.</p>
+            </div>
+
+            <div class="control-group session-stats">
+                <div>
+                    <p>Breaths</p>
+                    <strong id="breath-count">0</strong>
+                </div>
+                <div>
+                    <p>Session Time</p>
+                    <strong id="session-time">0s</strong>
+                </div>
+            </div>
+
+            <div class="control-actions">
+                <button id="start-btn">Start Session</button>
+            </div>
+        </section>
+
+        <section class="visuals">
+            <div class="progress-wrapper">
+                <div class="circle-container">
+                    <div class="circle" aria-hidden="true"></div>
+                    <div class="glow" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-indicator">
+            <p id="phase-text">Ready...</p>
+        </section>
+
+        <section class="affirmation-section">
+            <p id="affirmation-text" class="affirmation-text"></p>
+        </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
